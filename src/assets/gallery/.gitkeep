@@ -1,0 +1,3 @@
+# Galeria — coloque aqui as fotos reais dos trabalhos
+# Exemplo: rack.jpg, cameras.jpg, cabeamento.jpg, manutencao.jpg
+# Depois atualize src/components/GallerySection.jsx para usar <img>
