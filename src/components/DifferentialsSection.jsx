@@ -7,29 +7,30 @@ export default function DifferentialsSection() {
   return (
     <section
       id="diferenciais"
-      className="border-y border-border-subtle bg-surface-elevated/70 py-20 sm:py-24"
+      className="border-y border-border-subtle bg-surface-elevated/60 py-24 sm:py-28"
     >
       <Container>
         <Reveal>
           <SectionHeading
             eyebrow="Diferenciais"
             title="Por que empresas escolhem a RS2 Solutions"
-            description="Atendimento técnico com postura empresarial, priorizando continuidade e confiança."
+            description="Atendimento técnico com postura empresarial, priorizando continuidade, organização e confiança."
           />
         </Reveal>
 
-        <RevealGroup className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {differentials.map((item) => {
+        <RevealGroup className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {differentials.map((item, index) => {
             const Icon = item.icon
             return (
-              <RevealItem key={item.title} className="flex gap-4">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-surface text-accent-light">
-                  <Icon className="h-5 w-5" aria-hidden />
+              <RevealItem key={item.title} className="relative pt-2">
+                <span className="mb-5 block font-display text-xs font-semibold tracking-[0.2em] text-accent-light/70">
+                  {String(index + 1).padStart(2, '0')}
                 </span>
-                <div>
-                  <h3 className="font-display text-base font-semibold text-white">{item.title}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-text-muted">{item.description}</p>
+                <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl border border-border bg-surface text-accent-light">
+                  <Icon className="h-5 w-5" aria-hidden />
                 </div>
+                <h3 className="font-display text-lg font-semibold text-white">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-text-muted">{item.description}</p>
               </RevealItem>
             )
           })}

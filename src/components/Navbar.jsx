@@ -19,14 +19,14 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'border-b border-border/80 bg-surface/85 backdrop-blur-md'
+          ? 'border-b border-white/10 bg-surface/80 backdrop-blur-xl'
           : 'border-b border-transparent bg-transparent'
       }`}
     >
-      <Container className="flex h-16 items-center justify-between">
+      <Container className="flex h-16 items-center justify-between lg:h-[4.5rem]">
         <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-accent-soft text-accent-light">
-            <Server className="h-5 w-5" aria-hidden />
+          <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-accent/30 bg-accent-soft text-accent-light">
+            <Server className="h-4 w-4" aria-hidden />
           </span>
           <span className="font-display text-lg font-semibold tracking-tight text-white">
             RS2 <span className="text-accent-light">Solutions</span>
@@ -42,7 +42,7 @@ export default function Navbar() {
           <Button
             whatsapp
             message="Olá! Gostaria de solicitar um orçamento com a RS2 Solutions."
-            className="!py-2.5 !text-sm"
+            className="!px-5 !py-2.5 !text-sm"
           >
             Solicitar orçamento
           </Button>
@@ -50,7 +50,7 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-md text-text md:hidden"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-lg text-text md:hidden"
           aria-label={open ? 'Fechar menu' : 'Abrir menu'}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -60,7 +60,7 @@ export default function Navbar() {
       </Container>
 
       {open && (
-        <div className="border-t border-border bg-surface-elevated md:hidden">
+        <div className="border-t border-white/10 bg-surface/95 backdrop-blur-xl md:hidden">
           <Container className="flex flex-col gap-1 py-4">
             {navLinks.map((link) => (
               <NavLink
@@ -68,7 +68,7 @@ export default function Navbar() {
                 to={link.to}
                 end={link.to === '/'}
                 className={({ isActive }) =>
-                  `rounded-md px-3 py-3 text-base ${
+                  `rounded-lg px-3 py-3 text-base ${
                     isActive ? 'bg-accent-soft text-white' : 'text-text-muted'
                   }`
                 }
@@ -81,7 +81,6 @@ export default function Navbar() {
               whatsapp
               message="Olá! Gostaria de solicitar um orçamento com a RS2 Solutions."
               className="mt-2 w-full"
-              onClick={() => setOpen(false)}
             >
               Solicitar orçamento
             </Button>

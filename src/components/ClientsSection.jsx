@@ -5,7 +5,7 @@ import { clients } from '../data/clients'
 
 export default function ClientsSection() {
   return (
-    <section id="clientes" className="py-20 sm:py-24">
+    <section id="clientes" className="py-24 sm:py-28">
       <Container>
         <Reveal>
           <SectionHeading
@@ -24,7 +24,7 @@ export default function ClientsSection() {
               <RevealItem
                 key={client.id}
                 as="article"
-                className="overflow-hidden border border-border bg-surface-elevated transition-colors hover:border-accent/40"
+                className="overflow-hidden rounded-2xl border border-border bg-surface-elevated transition-colors hover:border-accent/35"
               >
                 <div
                   className={
@@ -49,9 +49,9 @@ export default function ClientsSection() {
                     loading="lazy"
                   />
                 </div>
-                <div className="border-t border-border-subtle px-5 py-4">
+                <div className="border-t border-border-subtle px-5 py-5">
                   <h3 className="font-display text-lg font-semibold text-white">{client.name}</h3>
-                  <p className="mt-1 text-sm text-text-muted">{client.description}</p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-text-muted">{client.description}</p>
                 </div>
               </RevealItem>
             )
