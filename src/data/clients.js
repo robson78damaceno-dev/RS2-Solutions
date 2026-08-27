@@ -1,7 +1,6 @@
 import frangoNoPote from '../assets/clients/frango-no-pote.jpg'
 import colegioRenascenca from '../assets/clients/colegio-renascenca.webp'
 import abratel from '../assets/clients/abratel.png'
-import nasserEmporioArabe from '../assets/clients/nasser-emporio-arabe.png'
 
 export const clients = [
   {
@@ -23,13 +22,5 @@ export const clients = [
     description: 'Suporte de TI e infraestrutura tecnológica para operação institucional.',
     image: abratel,
     fill: 'cover',
-  },
-  {
-    id: 'nasser-emporio-arabe',
-    name: 'Nasser Empório Árabe',
-    description: 'Infraestrutura de rede, suporte técnico e soluções de TI para o comércio.',
-    image: nasserEmporioArabe,
-    fill: 'cover',
-    objectPosition: 'center',
   },
 ]
